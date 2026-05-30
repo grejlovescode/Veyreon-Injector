@@ -1,0 +1,15 @@
+# Visual Studio Studio temp files
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# User-specific files
+config.json
+
+# Built binaries
+*.exe
+*.dll
+*.pdb
